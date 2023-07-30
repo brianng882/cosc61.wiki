@@ -9,3 +9,6 @@ Description: This comprehensive dataset provides a wealth of information about a
 Source: https://www.kaggle.com/datasets/nelgiriyewithana/countries-of-the-world-2023?resource=download
 
 Database file: [world-data-2023.csv](https://github.com/brianng882/cosc61/files/12210300/world-data-2023.csv)
+
+
+## 4 Example "Questions" that you Could Answer with the Dataset
