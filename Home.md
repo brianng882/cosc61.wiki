@@ -12,3 +12,8 @@ Database file: [world-data-2023.csv](https://github.com/brianng882/cosc61/files/
 
 
 ## 4 Example "Questions" that you Could Answer with the Dataset
+
+1. Which country has the highest life expectancy?
+2. Which countries don't have a minimum wage?
+3. Which country with gross tertiary education enrollment % higher than 60% has the lowest total tax rate?
+4. What countries lie within ±15 degrees latitude of the equator? (between -15 and 15 degrees latitude)
