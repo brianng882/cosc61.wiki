@@ -13,6 +13,7 @@ Database file: [world-data-2023.csv](https://github.com/brianng882/cosc61/files/
 ### Database Stats
 
 Number of records: 195
+
 Number of columns: 35
 
 ## 4 Example "Questions" that you Could Answer with the Dataset
