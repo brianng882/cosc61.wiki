@@ -10,7 +10,7 @@ Source: https://www.kaggle.com/datasets/nelgiriyewithana/countries-of-the-world-
 
 Database file: [world-data-2023.csv](https://github.com/brianng882/cosc61/files/12210300/world-data-2023.csv)
 
-### Database Stats
+### Dataset Stats
 
 Number of records: 195
 
