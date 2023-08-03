@@ -1,1 +1,1 @@
-Welcome to the cosc61 wiki!
+Welcome to Brian Ng's COSC61 database.
