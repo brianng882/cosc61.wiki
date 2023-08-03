@@ -1,5 +1,3 @@
-# Milestone 1: Dataset Research and Project Site
-
 ## About Dataset
 
 Dataset Name: Global Country Information Dataset 2023
