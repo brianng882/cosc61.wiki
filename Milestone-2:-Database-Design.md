@@ -13,7 +13,7 @@ ERD (.mwb file in google drive): https://drive.google.com/file/d/1DmfJVx7o9iF6BD
 4. Build 'Country Cities' table
 - Create table and define schema according to ERD for 'Country Cities'
 - Insert relevant columns from 'Countries' into 'Country Cities' using SELECT statement in subquery
-- Delete those same relevant columns from 'Countries'
+- Delete those same relevant columns from 'Countries' (except cID)
 
 5. Build 'Education' table (same 3 steps as 'Country Cities')
 6. Build 'Economics' table (same 3 steps as 'Country Cities')
