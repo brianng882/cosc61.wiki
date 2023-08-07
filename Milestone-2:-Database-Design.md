@@ -7,12 +7,12 @@ ERD (.mwb file in google drive): https://drive.google.com/file/d/1DmfJVx7o9iF6BD
 ## Task 2: Database Build Plan
 
 1. Create parent table 'Countries' and define schema to include all attributes in the database
-2. Change name of columns in CSV file to match attributes in 'Countries'
+2. Change names of columns in CSV file to match attributes in 'Countries'
 3. Load CSV file into 'Countries' table
 
 4. Build 'Country Cities' table
 - Create table and define schema according to ERD for 'Country Cities'
-- Insert relevant columns from 'Countries' into 'Country Cities'
+- Insert relevant columns from 'Countries' into 'Country Cities' using SELECT statement in subquery
 - Delete those same relevant columns from 'Countries'
 
 5. Build 'Education' table (same 3 steps as 'Country Cities')
