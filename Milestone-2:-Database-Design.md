@@ -6,11 +6,19 @@ ERD (.mwb file in google drive): https://drive.google.com/file/d/1DmfJVx7o9iF6BD
 
 ## Task 2: Database Build Plan
 
-1. Create table 'Countries' and define schema to include all attributes in database
-2. Change name of columns in CSV file to match name of attributes in table
-3. Load CSV file into MYSQL table
+1. Create parent table 'Countries' and define schema to include all attributes in the database
+2. Change name of columns in CSV file to match attributes in 'Countries'
+3. Load CSV file into 'Countries' table
 
 4. Build 'Country Cities' table
-> Create table and define schema for 'Country Cities'
-> Insert relevant columns from 'Countries' into 'Country Cities'
-> Delete columns from 'Countries'
+- Create table and define schema according to ERD for 'Country Cities'
+- Insert relevant columns from 'Countries' into 'Country Cities'
+- Delete those same relevant columns from 'Countries'
+
+5. Build 'Education' table (same 3 steps as 'Country Cities')
+6. Build 'Economics' table (same 3 steps as 'Country Cities')
+7. Build 'Country Currency' table (same 3 steps as 'Country Cities')
+8. Build 'Environment' table (same 3 steps as 'Country Cities')
+9. Build 'Health' table (same 3 steps as 'Country Cities')
+10. Build 'Military' table (same 3 steps as 'Country Cities')
+11. Build 'Population' table (same 3 steps as 'Country Cities')
