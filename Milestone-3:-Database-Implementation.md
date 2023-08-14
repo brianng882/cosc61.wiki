@@ -40,3 +40,93 @@ ALTER TABLE countries
 DROP COLUMN capital_maj_city,
 DROP COLUMN largest_city;
 ```
+6. Insert relevant columns into 'education' table and delete those columns from 'countries'
+```
+# Build 'education' table
+# Insert into 'education'
+INSERT INTO education(cID, prim_enroll, tert_enroll)
+SELECT cID, prim_enroll, tert_enroll FROM countries;
+# Delete columns from 'countries'
+ALTER TABLE countries
+DROP COLUMN prim_enroll,
+DROP COLUMN tert_enroll;
+```
+7. Insert relevant columns into 'economics' table and delete those columns from 'countries'
+```
+# Build 'economics' table
+# Insert into 'economics'
+INSERT INTO economics(cID, gdp, min_wage, gas_price, cpi, cpi_change_percent, tax_rev_percent, tax_rate)
+SELECT cID, gdp, min_wage, gas_price, cpi, cpi_change_percent, tax_rev_percent, tax_rate FROM countries;
+# Delete columns from 'countries'
+ALTER TABLE countries
+DROP COLUMN gdp,
+DROP COLUMN min_wage,
+DROP COLUMN gas_price,
+DROP COLUMN cpi,
+DROP COLUMN cpi_change_percent,
+DROP COLUMN tax_rev_percent,
+DROP COLUMN tax_rate;
+```
+8. Insert relevant columns into 'country_currency' table and delete those columns from 'countries'
+```
+# Build 'country_currency' table
+# Insert into 'country_currency'
+INSERT INTO country_currency(cID, curr_code)
+SELECT cID, curr_code FROM countries;
+# Delete columns from 'countries'
+ALTER TABLE countries
+DROP COLUMN curr_code;
+```
+9. Insert relevant columns into 'environment' table and delete those columns from 'countries'
+```
+# Build 'environment' table
+# Insert into 'environment'
+INSERT INTO environment(cID, agri_land_percent, land_area, forest_area_percent, co2_em)
+SELECT cID, agri_land_percent, land_area, forest_area_percent, co2_em FROM countries;
+# Delete columns from 'countries'
+ALTER TABLE countries
+DROP COLUMN agri_land_percent,
+DROP COLUMN land_area,
+DROP COLUMN forest_area_percent,
+DROP COLUMN co2_em;
+```
+10. Insert relevant columns into 'health' table and delete those columns from 'countries'
+```
+# Build 'health' table
+# Insert into 'health'
+INSERT INTO health(cID, phys_p_thousand, inf_mortality, mat_mortality_rat, out_health_exp)
+SELECT cID, phys_p_thousand, inf_mortality, mat_mortality_rat, out_health_exp FROM countries;
+# Delete columns from 'countries'
+ALTER TABLE countries
+DROP COLUMN phys_p_thousand,
+DROP COLUMN inf_mortality,
+DROP COLUMN mat_mortality_rat,
+DROP COLUMN out_health_exp;
+```
+11. Insert relevant columns into 'military' table and delete those columns from 'countries'
+```
+# Build 'military' table
+# Insert into 'military'
+INSERT INTO military(cID, military_size)
+SELECT cID, military_size FROM countries;
+# Delete columns from 'countries'
+ALTER TABLE countries
+DROP COLUMN military_size;
+```
+12. Insert relevant columns into 'population' table and delete those columns from 'countries'
+```
+# Build 'population' table
+# Insert into 'population'
+INSERT INTO population(cID, population, density, birth_rate, fertility_rate, life_expect, urban_pop, lab_parti_percent, unemp_rate_percent)
+SELECT cID, population, density, birth_rate, fertility_rate, life_expect, urban_pop, lab_parti_percent, unemp_rate_percent FROM countries;
+# Delete columns from 'countries'
+ALTER TABLE countries
+DROP COLUMN population,
+DROP COLUMN density,
+DROP COLUMN birth_rate,
+DROP COLUMN fertility_rate,
+DROP COLUMN life_expect,
+DROP COLUMN urban_pop,
+DROP COLUMN lab_parti_percent,
+DROP COLUMN unemp_rate_percent;
+```
