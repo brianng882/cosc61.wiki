@@ -1,6 +1,6 @@
 ## Task 1: Create and execute a SQL Script to implement to schema of the database (DDL)
 
-.sql file https://drive.google.com/file/d/1RTBGGje3QsFunsWKmZOAqGnap4UluZ3G/view?usp=sharing
+.sql file https://drive.google.com/file/d/1X-s0U5xQL8GNwxH_f0JE8vubIkxKfM6E/view?usp=sharing
 
 ## Task 2: Import the Data into your Database
 
@@ -26,4 +26,4 @@
 * Changed 'unemp_rate_%' column from percentage format to decimal w/ 4 decimal places
 * Deleted ',' from numbers in 'urban_pop' column
 * Replace all empty cells in CSV with 0
-3. Export .csv file in Western(ASCII) format
+3. Export .csv file in Western(ASCII) format [Cleaned CSV file](https://drive.google.com/file/d/1E3AmD8VpHh-LY5U-PAptx9x_6ZYZYKTB/view?usp=sharing)
