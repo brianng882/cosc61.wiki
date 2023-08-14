@@ -2,6 +2,17 @@
 
 .sql file https://drive.google.com/file/d/1X-s0U5xQL8GNwxH_f0JE8vubIkxKfM6E/view?usp=sharing
 
+Table schemas after finishing implementation (columns deleted from 'countries' table after transferring data)
+<img width="544" alt="Screenshot 2023-08-14 at 13 53 47" src="https://github.com/brianng882/cosc61/assets/90651095/7f6c6864-7b34-443c-a954-6f80ea21e6ac">
+<img width="509" alt="Screenshot 2023-08-14 at 13 54 04" src="https://github.com/brianng882/cosc61/assets/90651095/ad441761-1250-45d2-a379-4f8faac8ad05">
+<img width="619" alt="Screenshot 2023-08-14 at 13 54 18" src="https://github.com/brianng882/cosc61/assets/90651095/d67e86e4-ffde-4e48-956a-d59dcd0e5874">
+<img width="530" alt="Screenshot 2023-08-14 at 13 54 32" src="https://github.com/brianng882/cosc61/assets/90651095/54525d5f-b524-4e48-aba9-6bb2d6b85c5f">
+<img width="485" alt="Screenshot 2023-08-14 at 13 55 23" src="https://github.com/brianng882/cosc61/assets/90651095/728c6ea1-7442-4099-a8ab-b30cd3e41686">
+<img width="644" alt="Screenshot 2023-08-14 at 13 55 37" src="https://github.com/brianng882/cosc61/assets/90651095/0931e466-9f8c-4acc-99ea-93cd57ed3659">
+<img width="515" alt="Screenshot 2023-08-14 at 13 55 51" src="https://github.com/brianng882/cosc61/assets/90651095/6115b14e-1c56-4345-a8e2-191862b64769">
+<img width="545" alt="Screenshot 2023-08-14 at 13 56 03" src="https://github.com/brianng882/cosc61/assets/90651095/7863188b-1067-400b-b54e-96695d3e3b10">
+
+
 ## Task 2: Import the Data into your Database
 
 1. Change column headers in .csv file to match attribute names in 'countries' table
