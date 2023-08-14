@@ -41,7 +41,7 @@ Table schemas after finishing implementation (columns deleted from 'countries' t
 * Changed 'tax_rate' column from percentage format to decimal w/ 4 decimal places
 * Changed 'unemp_rate_%' column from percentage format to decimal w/ 4 decimal places
 * Deleted ',' from numbers in 'urban_pop' column
-* Replace all empty cells in CSV with 0 (there was inconsistency in data where some cells with value 0 were left empty) - NOTE: Initially, only half the rows int he CSV were being imported into the database. Filling the empty cells with 0 fixed the issue.
+* Replace all empty cells in CSV with 0 (there was inconsistency in data where some cells with value 0 were left empty) - Note: Initially, only half the rows int he CSV were being imported into the database. Filling the empty cells with 0 fixed the issue.
 3. Export .csv file in Western(ASCII) format - [Cleaned CSV file](https://drive.google.com/file/d/1E3AmD8VpHh-LY5U-PAptx9x_6ZYZYKTB/view?usp=sharing)
 4. Import .csv file data into 'countries' table using 'Table Data Import Wizard'
 5. Insert relevant columns into 'country_cities' table and delete those columns from 'countries'
