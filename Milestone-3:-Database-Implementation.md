@@ -145,3 +145,20 @@ DROP COLUMN urban_pop,
 DROP COLUMN lab_parti_percent,
 DROP COLUMN unemp_rate_percent;
 ```
+
+## Task 3: Execute SQL Queries to answer one of the proposed question from Milestone 1
+Question: Which country with gross tertiary education enrollment % higher than 60% has the lowest total tax rate?
+Query:
+```
+SELECT a.country, b.tert_enroll, c.tax_rate 
+FROM countries a
+JOIN education b ON a.cID=b.cID
+JOIN economics c ON a.cID=c.cID
+WHERE b.tert_enroll > .6
+ORDER BY c.tax_rate;
+```
+Result of query:
+<img width="1041" alt="Screenshot 2023-08-14 at 14 21 39" src="https://github.com/brianng882/cosc61/assets/90651095/a0af4134-f36e-4182-a14d-a20a24526f2e">
+
+Findings to question:
+Georgia has the lowest total tax rate out of all countries with gross tertiary education enrollment % higher than 60%.
