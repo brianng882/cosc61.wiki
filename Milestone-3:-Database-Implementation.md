@@ -4,6 +4,5 @@
 
 ## Task 2: Import the Data into your Database
 
-1. Change column headers in .csv file to match attribute names in 'countries' table
-   https://drive.google.com/file/d/1J17rI2IbSZt3tvilMPvyVbJYF7OMkXgm/view?usp=sharing
+1. Change column headers in .csv file to match attribute names in 'countries' table [(.csv file with changed headers)](https://drive.google.com/file/d/1J17rI2IbSZt3tvilMPvyVbJYF7OMkXgm/view?usp=sharing)
 2. Opened .csv file 
