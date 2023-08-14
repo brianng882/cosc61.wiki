@@ -148,6 +148,7 @@ DROP COLUMN unemp_rate_percent;
 
 ## Task 3: Execute SQL Queries to answer one of the proposed question from Milestone 1
 Question: Which country with gross tertiary education enrollment % higher than 60% has the lowest total tax rate?
+
 Query:
 ```
 SELECT a.country, b.tert_enroll, c.tax_rate 
