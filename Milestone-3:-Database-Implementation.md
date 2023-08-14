@@ -26,4 +26,4 @@
 * Changed 'unemp_rate_%' column from percentage format to decimal w/ 4 decimal places
 * Deleted ',' from numbers in 'urban_pop' column
 * Replace all empty cells in CSV with 0
-3. Export .csv file in Western(ASCII) format [Cleaned CSV file](https://drive.google.com/file/d/1E3AmD8VpHh-LY5U-PAptx9x_6ZYZYKTB/view?usp=sharing)
+3. Export .csv file in Western(ASCII) format - [Cleaned CSV file](https://drive.google.com/file/d/1E3AmD8VpHh-LY5U-PAptx9x_6ZYZYKTB/view?usp=sharing)
