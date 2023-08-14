@@ -30,11 +30,13 @@
 
 4. Import .csv file data into 'countries' table using 'Table Data Import Wizard'
 5. Insert relevant columns into 'country_cities' table and delete those columns from 'countries'
-`# Build 'country_cities' table
+```
+# Build 'country_cities' table
 # Insert into 'country_cities'
 INSERT INTO country_cities(cID, capital_maj_city, largest_city)
 SELECT cID, capital_maj_city, largest_city FROM countries;
 # Delete columns from 'countries'
 ALTER TABLE countries
 DROP COLUMN capital_maj_city,
-DROP COLUMN largest_city;`
+DROP COLUMN largest_city;
+```
