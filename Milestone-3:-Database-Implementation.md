@@ -1,5 +1,10 @@
 ## Task 1: Create and execute a SQL Script to implement to schema of the database (DDL)
 
+Steps taken:
+1. Use 'Forward Engineer SQL CREATE Script' for ERD file
+2. Change 'Constraint' name on all tables so they are unique and don't cause conflict
+3. Run .sql file
+
 .sql file https://drive.google.com/file/d/1X-s0U5xQL8GNwxH_f0JE8vubIkxKfM6E/view?usp=sharing
 
 Table schemas after finishing implementation (columns deleted from 'countries' table after transferring data)
@@ -16,7 +21,7 @@ Table schemas after finishing implementation (columns deleted from 'countries' t
 ## Task 2: Import the Data into your Database
 
 1. Change column headers in .csv file to match attribute names in 'countries' table
-2. Opened .csv file in excel and manually format cells to fit mysql attribute types 
+2. Opened .csv file in excel and manually clean cells to fit mysql format 
 * Changed 'agri_land_%' column from percentage format to decimal w/ 4 decimal places
 * Deleted ',' from numbers in 'land_area' column
 * Deleted ',' from numbers in 'military_size' column
@@ -38,7 +43,6 @@ Table schemas after finishing implementation (columns deleted from 'countries' t
 * Deleted ',' from numbers in 'urban_pop' column
 * Replace all empty cells in CSV with 0
 3. Export .csv file in Western(ASCII) format - [Cleaned CSV file](https://drive.google.com/file/d/1E3AmD8VpHh-LY5U-PAptx9x_6ZYZYKTB/view?usp=sharing)
-
 4. Import .csv file data into 'countries' table using 'Table Data Import Wizard'
 5. Insert relevant columns into 'country_cities' table and delete those columns from 'countries'
 ```
