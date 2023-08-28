@@ -52,3 +52,29 @@ Other Features:
 
 
 ## Timeline
+1. Planned out enhancement features that I wanted to execute
+2. Opened existing EC2 server on AWS and started MYSQL.
+3. Opened EC2 MYSQL databases on MYSQL Workbench. (At this point it only contains pets database)
+4. Export database from local device to EC2 server. I used [this guide](https://dev.mysql.com/doc/workbench/en/wb-admin-export-import-management.html) to figure out how to export cross servers.
+
+a) Used export wizard on local device database to obtain .sql file
+
+b) Used import wizard on EC2 server to import .sql file (Here is the [final .sql file](https://drive.google.com/file/d/19L_ZBs6_091kPCXtbPxHnZ8mw8zWT3Vw/view?usp=sharing))
+
+c) Encountered problem with ERROR 1046: No database selected when using import wizard. I added "USE global_countries;" to the mysql file after realizing this is what was causing the error. (I used this [link](https://stackoverflow.com/questions/4005409/error-1046-no-database-selected-how-to-resolve) to figure out what the error means)
+
+d) Tested whether the import had worked through the EC2 server command line
+
+<img width="619" alt="Screenshot 2023-08-28 at 18 51 14" src="https://github.com/brianng882/cosc61/assets/90651095/303e824e-774e-4d85-a346-55f647374e9b">
+
+5. Writing the html file (Source used: [HTML Guide](https://www.w3schools.com/html/default.asp))
+
+a) Used html form syntax
+
+b) Learned how to use radio button syntax `<input type="radio" name="s_life_order" value="Desc">`
+
+c) Used pre-saved html icons for the ascending `&#x2191;` and descending button `&#x2193;`
+
+6. Writing the PHP file (Source used: [PHP Guide](https://www.w3schools.com/php/default.asp))
+
+a) 
