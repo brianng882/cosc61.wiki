@@ -1,6 +1,6 @@
-## Task 1
+# Task 1
 
-### Enhancement Documentation
+## Enhancement Documentation
 
 Overview:
 
@@ -22,8 +22,35 @@ There are 4 main types of filters implemented in my search tool:
 3) A 'Range Filter' takes input from a set of radio buttons that let users select pre-defined cases. (I.e. 250 million+ in population)
 4) An 'Order Filter' lets users select either ascending or descending. The web app orders the results based on these 'Order Filters'. 
 
+
+Filter Specifics:
+
+a) Country - Keyword (String Filter), Order Filter
+
+b) GDP - Range Filter (1 trillion+, 250 billion to 1 trillion, Less than 250 billion), Order Filter
+
+c) Minimum Wage - Max, Min Filter (Number Filter), Order Filter
+
+d) Population - Range Filter (250 million+, 10 million to 250 million, less than 10 million), Order Filter
+
+e) Tax Rate - Max, Min Filter (Number Filter), Order Filter
+
+f) Tertiary Enrollment - Max, Min Filter (Number Filter), Order Filter
+
+g) Life Expectancy - Max, Min Filter (Number Filter), Order Filter
+
+h) Latitude - Max, Min Filter (Number Filter), Order Filter
+
+i) Longitude - Max, Min Filter (Number Filter), Order Filter
+
 Other Features:
 
 1) Reset - Press reset to clear form
 
-### Timeline
+### Modules
+
+1) HTML File - global_countries.html: HTML form that takes input for queries
+2) PHP File - global_countries_search.html: PHP file that the HTML form runs to execute queries and display results. This PHP file has to be able to parse together a really long and complicated query that contains multiple different 'WHERE' conditions and 'ORDER BY' conditions.
+
+
+## Timeline
