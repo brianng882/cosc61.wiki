@@ -77,4 +77,28 @@ c) Used pre-saved html icons for the ascending `&#x2191;` and descending button 
 
 6. Writing the PHP file (Source used: [PHP Guide](https://www.w3schools.com/php/default.asp))
 
-a) 
+Problems encountered:
+
+1. Figuring out how to create queries with multiple WHERE conditions
+
+a) Created $conditions, $params, $paramTypes arrays to hold conditions
+
+b) For each condition, add the condition syntax which includes a placeholder into the $conditions array (i.e. 'd.gdp > ?')
+
+c) Append the parameter and parameter type into their respective arrays
+
+d) After doing this for every single condition, append each condition to an initial query. I used the following code:
+`// Initial query
+$query = "SELECT * FROM countries a
+JOIN country_cities b ON a.cid=b.cid
+JOIN country_currency c ON a.cid=c.cid
+JOIN economics d ON a.cid=d.cid
+JOIN education e ON a.cid=e.cid
+JOIN environment f ON a.cid=f.cid
+JOIN health g ON a.cid=g.cid
+JOIN military h ON a.cid=h.cid
+JOIN population i ON a.cid=i.cid";`
+`// Append WHERE conditions
+if (!empty($conditions)) {
+    $query .= " WHERE " . implode(" AND ", $conditions);
+}`
