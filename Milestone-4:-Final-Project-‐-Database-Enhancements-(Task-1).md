@@ -79,7 +79,7 @@ c) Used pre-saved html icons for the ascending `&#x2191;` and descending button 
 
 Problems encountered:
 
-1. Figuring out how to create queries with multiple WHERE conditions
+1. Figuring out how to create queries with multiple WHERE conditions (Source I used to figure out this approach: [Link](https://forums.phpfreaks.com/topic/276707-how-to-do-multiple-condition-in-sql-query-using-php-and-ajax/)
 
 a) Created $conditions, $params, $paramTypes arrays to hold conditions
 
