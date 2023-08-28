@@ -1,5 +1,3 @@
-# Task 1
-
 ## Enhancement Documentation
 
 Overview:
