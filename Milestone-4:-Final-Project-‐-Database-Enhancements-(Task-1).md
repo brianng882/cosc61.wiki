@@ -89,18 +89,5 @@ c) Append the parameter and parameter type into their respective arrays
 
 d) After doing this for every single condition, append each condition to an initial query. I used the following code:
 
-`// Initial query
-$query = "SELECT * FROM countries a
-JOIN country_cities b ON a.cid=b.cid
-JOIN country_currency c ON a.cid=c.cid
-JOIN economics d ON a.cid=d.cid
-JOIN education e ON a.cid=e.cid
-JOIN environment f ON a.cid=f.cid
-JOIN health g ON a.cid=g.cid
-JOIN military h ON a.cid=h.cid
-JOIN population i ON a.cid=i.cid";`
-
-`// Append WHERE conditions
-if (!empty($conditions)) {
-    $query .= " WHERE " . implode(" AND ", $conditions);
-}`
+<img width="302" alt="Screenshot 2023-08-28 at 19 36 05" src="https://github.com/brianng882/cosc61/assets/90651095/f7933d11-2ded-4d20-81b2-c1270dc5746b">
+<img width="483" alt="Screenshot 2023-08-28 at 19 36 17" src="https://github.com/brianng882/cosc61/assets/90651095/1089b78d-84ce-43c6-a22d-5b2dc8ccab83">
