@@ -88,6 +88,7 @@ b) For each condition, add the condition syntax which includes a placeholder int
 c) Append the parameter and parameter type into their respective arrays
 
 d) After doing this for every single condition, append each condition to an initial query. I used the following code:
+
 `// Initial query
 $query = "SELECT * FROM countries a
 JOIN country_cities b ON a.cid=b.cid
@@ -98,6 +99,7 @@ JOIN environment f ON a.cid=f.cid
 JOIN health g ON a.cid=g.cid
 JOIN military h ON a.cid=h.cid
 JOIN population i ON a.cid=i.cid";`
+
 `// Append WHERE conditions
 if (!empty($conditions)) {
     $query .= " WHERE " . implode(" AND ", $conditions);
