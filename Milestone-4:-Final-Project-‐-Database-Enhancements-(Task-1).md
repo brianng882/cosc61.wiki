@@ -47,8 +47,8 @@ Other Features:
 
 ### Modules
 
-1) HTML File - global_countries.html: HTML form that takes input for queries in multiple different ways (text box, radio buttons)
-2) PHP File - global_countries_search.html: PHP file that the HTML form runs to execute queries and display results. This PHP file has to be able to parse together really long and complicated queries that contains multiple different 'WHERE' conditions and 'ORDER BY' conditions.
+1) HTML File ([file](https://github.com/brianng882/cosc61/blob/main/global_countries.html)) - global_countries.html: HTML form that takes input for queries in multiple different ways (text box, radio buttons)
+2) PHP File ([file](https://github.com/brianng882/cosc61/blob/main/global_countries_search.php)) - global_countries_search.html: PHP file that the HTML form runs to execute queries and display results. This PHP file has to be able to parse together really long and complicated queries that contains multiple different 'WHERE' conditions and 'ORDER BY' conditions.
 
 
 ## Timeline
