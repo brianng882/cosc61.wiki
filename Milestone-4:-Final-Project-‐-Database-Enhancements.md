@@ -24,6 +24,6 @@ There are 4 main types of filters implemented in my search tool:
 
 Other Features:
 
-Reset - Press reset to clear form
+1) Reset - Press reset to clear form
 
 ### Timeline
