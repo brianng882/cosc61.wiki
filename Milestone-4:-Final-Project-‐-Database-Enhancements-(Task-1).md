@@ -79,7 +79,7 @@ c) Used pre-saved html icons for the ascending `&#x2191;` and descending button 
 
 Problems encountered:
 
-1. Figuring out how to create queries with multiple WHERE conditions (Source I used to figure out this approach: [Link](https://forums.phpfreaks.com/topic/276707-how-to-do-multiple-condition-in-sql-query-using-php-and-ajax/)
+1. Figuring out how to create queries with multiple WHERE conditions (Source I used to figure out this approach: [Link](https://forums.phpfreaks.com/topic/276707-how-to-do-multiple-condition-in-sql-query-using-php-and-ajax/))
 
 a) Created $conditions, $params, $paramTypes arrays to hold conditions
 
@@ -91,3 +91,17 @@ d) After doing this for every single condition, append each condition to an init
 
 <img width="302" alt="Screenshot 2023-08-28 at 19 36 05" src="https://github.com/brianng882/cosc61/assets/90651095/f7933d11-2ded-4d20-81b2-c1270dc5746b">
 <img width="483" alt="Screenshot 2023-08-28 at 19 36 17" src="https://github.com/brianng882/cosc61/assets/90651095/1089b78d-84ce-43c6-a22d-5b2dc8ccab83">
+
+2. Figuring out how to append the multiple ORDER BY conditions (After testing with different approaches, I used a similar approach as problem 1)
+
+a) For each condition, I directly appended the Order By conditions into a $orderBy array. For example:
+
+<img width="354" alt="Screenshot 2023-08-28 at 19 41 38" src="https://github.com/brianng882/cosc61/assets/90651095/8046b3e6-d636-4517-b9cf-126b0feee137">
+
+b) Appended the ORDER BY conditions to the query with the initial query and the WHERE conditions:
+
+<img width="438" alt="Screenshot 2023-08-28 at 19 43 08" src="https://github.com/brianng882/cosc61/assets/90651095/80c42d2c-19b6-4b57-bab8-4712df17fda3">
+
+3. Coming up with the syntax for the results display page - Used this source to figure out the syntax: [fetch_assoc guide](https://www.php.net/manual/en/function.mysql-fetch-assoc.php) 
+
+<img width="1436" alt="Screenshot 2023-08-28 at 19 47 28" src="https://github.com/brianng882/cosc61/assets/90651095/4487438d-941f-4c94-ae5e-6f6cd3c9186c">
