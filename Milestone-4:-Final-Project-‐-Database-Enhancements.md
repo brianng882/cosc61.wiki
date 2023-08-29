@@ -152,3 +152,9 @@ Output:
 
 
 Result: 69 countries.
+
+### Reflections on the process of building a database with a goal of learning from the data
+
+I think with the addition of my front-end advancement to my database, it becomes really easy to query the database to answer questions correctly and quickly. As opposed to typing a really long MYSQL query, it only takes a few seconds to input the correct filter parameters. This is evident in the answer to the 4 questions above which took me significantly less time to find results compared to if I had to directly query the database with MYSQL statements.
+
+Throughout this process of building the database with a goal to learn from the data, it has become evident to me that although building a database to query data might not be the most effective when trying to process small amounts of data, doing so for large amounts of data with complex relationships is really beneficial. With a structured database and appropriate front-end, we are able to gain insights on complicated data very quickly while avoiding human error.
