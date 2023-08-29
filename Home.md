@@ -1,5 +1,18 @@
 Welcome to my COSC61 database.
 
+## Project Summary
+
+Overview:
+
+I built an AWS-hosted front-end search tool for a database containing information about all the countries in the world. The search tool lets users query results by applying one or more filters on a simple, easy to use front-end web app.
+
+[Database Source](https://www.kaggle.com/datasets/nelgiriyewithana/countries-of-the-world-2023?resource=download)
+
+Search Tool:
+
+![54 173 194 251_global_countries html](https://github.com/brianng882/cosc61/assets/90651095/19a3969e-d658-4f73-84ef-b92aa7e2c4ec)
+
+
 ## Table of Contents
 
 [Milestone 1: Dataset Research and Project Site](https://github.com/brianng882/cosc61/wiki/Milestone-1:-Dataset-Research-and-Project-Site)
