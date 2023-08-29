@@ -140,6 +140,10 @@ Result: 45 countries.
 
 ### Question 3: Which country with gross tertiary education enrollment % higher than 60% has the lowest total tax rate?
 
+Input:
 
+Output:
+
+Result:
 
 ### Question 4: What countries lie within ±15 degrees latitude of the equator? (between -15 and 15 degrees latitude)
