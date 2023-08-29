@@ -115,3 +115,31 @@ b) Appended the ORDER BY conditions to the query with the initial query and the 
 4. PHP Guide - https://www.w3schools.com/php/default.asp
 5. How to create queries with multiple conditions in php - https://forums.phpfreaks.com/topic/276707-how-to-do-multiple-condition-in-sql-query-using-php-and-ajax/
 6. Using fetch_assoc to write results statement - https://www.php.net/manual/en/function.mysql-fetch-assoc.php
+
+# Task 2
+
+### Question 1: Which country has the highest life expectancy?
+
+Input: ![54 173 194 251_global_countries html](https://github.com/brianng882/cosc61/assets/90651095/09d63903-2835-40ca-83ed-32c639885096)
+Output: 
+
+<img width="801" alt="Screenshot 2023-08-28 at 21 58 27" src="https://github.com/brianng882/cosc61/assets/90651095/a7c21f51-6148-456d-926f-73348cc1353b">
+
+Result: San Marino at 85.4 years.
+
+### Question 2: How many countries don't have a minimum wage?
+
+Input: 
+![54 173 194 251_global_countries html (1)](https://github.com/brianng882/cosc61/assets/90651095/fd6e4c05-61a8-4172-bec8-b467d7f90937)
+
+Output:
+
+<img width="813" alt="Screenshot 2023-08-28 at 22 11 51" src="https://github.com/brianng882/cosc61/assets/90651095/126d8c76-eadd-439d-9bfb-bea79c647961">
+
+Result: 45 countries.
+
+### Question 3: Which country with gross tertiary education enrollment % higher than 60% has the lowest total tax rate?
+
+
+
+### Question 4: What countries lie within ±15 degrees latitude of the equator? (between -15 and 15 degrees latitude)
