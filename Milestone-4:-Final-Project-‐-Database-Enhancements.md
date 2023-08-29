@@ -141,9 +141,23 @@ Result: 45 countries.
 ### Question 3: Which country with gross tertiary education enrollment % higher than 60% has the lowest total tax rate?
 
 Input:
+![54 173 194 251_global_countries html (2)](https://github.com/brianng882/cosc61/assets/90651095/c95ea8db-31d5-44df-adc2-ab15d1f7b014)
+
+
+Output: 
+<img width="808" alt="Screenshot 2023-08-28 at 22 14 46" src="https://github.com/brianng882/cosc61/assets/90651095/f7cde667-101a-4662-9383-4d2be362d274">
+
+
+Result: Georgia.
+
+### Question 4: How many countries lie within ±15 degrees latitude of the equator? (between -15 and 15 degrees latitude)
+
+Input: 
+![54 173 194 251_global_countries html (3)](https://github.com/brianng882/cosc61/assets/90651095/26544a5d-6154-4b5f-9828-5483228dc018)
+
 
 Output:
+<img width="807" alt="Screenshot 2023-08-28 at 22 16 08" src="https://github.com/brianng882/cosc61/assets/90651095/7935a4f6-372e-4475-b028-3d5c182a6b55">
 
-Result:
 
-### Question 4: What countries lie within ±15 degrees latitude of the equator? (between -15 and 15 degrees latitude)
+Result: 69 countries.
