@@ -6,7 +6,7 @@ Overview:
 
 I built an AWS-hosted front-end search tool for a database containing information about all the countries in the world. The search tool lets users query results by applying one or more filters on a simple, easy to use front-end web app.
 
-[Database Source](https://www.kaggle.com/datasets/nelgiriyewithana/countries-of-the-world-2023?resource=download)
+Database Source: https://www.kaggle.com/datasets/nelgiriyewithana/countries-of-the-world-2023?resource=download
 
 Search Tool:
 
