@@ -23,3 +23,5 @@ Welcome to my COSC61 database.
 > [Task 1: Database Features and Enhancements](https://github.com/brianng882/cosc61/wiki/Milestone-4:-Final-Project-%E2%80%90-Database-Enhancements#task-1-database-features-and-enhancements)
 
 > [Task 2: Answering Questions](https://github.com/brianng882/cosc61/wiki/Milestone-4:-Final-Project-%E2%80%90-Database-Enhancements#task-2-answering-questions)
+
+[Resources Used](https://github.com/brianng882/cosc61/wiki/Resources-Used)
