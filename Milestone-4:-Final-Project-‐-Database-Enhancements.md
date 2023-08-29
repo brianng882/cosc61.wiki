@@ -1,4 +1,4 @@
-# Task 1
+# Task 1: Database Features and Enhancements
 ## Enhancement Documentation
 
 Overview:
@@ -107,7 +107,7 @@ b) Appended the ORDER BY conditions to the query with the initial query and the 
 
 <img width="1436" alt="Screenshot 2023-08-28 at 19 47 28" src="https://github.com/brianng882/cosc61/assets/90651095/4487438d-941f-4c94-ae5e-6f6cd3c9186c">
 
-# Task 2
+# Task 2: Answering Questions
 
 ### Question 1: Which country has the highest life expectancy?
 
